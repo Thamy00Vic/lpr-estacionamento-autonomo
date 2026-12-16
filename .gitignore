@@ -1,0 +1,8 @@
+﻿venv/
+node_modules/
+__pycache__/
+*.pyc
+debug_placa_recortada.jpg
+.env
+
+desktop.ini
