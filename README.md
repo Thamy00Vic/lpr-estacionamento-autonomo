@@ -28,3 +28,11 @@ lpr-estacionamento-autonomo/
     │   └── carro_teste.jpg
     └── src/
         └── detector_placa.py
+
+#Como Executar Localmente
+Pré-requisitos
+Node.js (v18+)
+
+Python (3.10+)
+
+Tesseract OCR instalado em C:\Program Files\Tesseract-OCR\tesseract.exe
